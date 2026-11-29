@@ -1,83 +1,95 @@
 {
- "fetchedAt": "2026-11-27T14:58:51+00:00",
+ "fetchedAt": "2026-11-29T23:59:49+00:00",
  "source": "Forex Factory",
  "events": [
   {
-   "title": "French Flash Manufacturing PMI",
+   "title": "German Prelim CPI m/m",
    "country": "EUR",
-   "date": "2026-11-23T03:15:00-05:00",
+   "date": "2026-11-30T02:29:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "French Flash Services PMI",
+   "title": "ECB President Lagarde Speaks",
    "country": "EUR",
-   "date": "2026-11-23T03:15:00-05:00",
+   "date": "2026-11-30T09:30:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "German Flash Manufacturing PMI",
+   "title": "ECB President Lagarde Speaks",
    "country": "EUR",
-   "date": "2026-11-23T03:30:00-05:00",
+   "date": "2026-11-30T11:30:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "German Flash Services PMI",
+   "title": "Core CPI Flash Estimate y/y",
    "country": "EUR",
-   "date": "2026-11-23T03:30:00-05:00",
+   "date": "2026-12-01T05:00:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "Flash Manufacturing PMI",
-   "country": "GBP",
-   "date": "2026-11-23T04:30:00-05:00",
+   "title": "CPI Flash Estimate y/y",
+   "country": "EUR",
+   "date": "2026-12-01T05:00:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "Flash Services PMI",
-   "country": "GBP",
-   "date": "2026-11-23T04:30:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "Flash Manufacturing PMI",
+   "title": "ISM Manufacturing PMI",
    "country": "USD",
-   "date": "2026-11-23T09:45:00-05:00",
+   "date": "2026-12-01T10:00:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "Flash Services PMI",
+   "title": "JOLTS Job Openings",
    "country": "USD",
-   "date": "2026-11-23T09:45:00-05:00",
+   "date": "2026-12-01T10:00:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "CB Consumer Confidence",
-   "country": "USD",
-   "date": "2026-11-24T10:00:00-05:00",
+   "title": "ECB President Lagarde Speaks",
+   "country": "EUR",
+   "date": "2026-12-02T03:40:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "Core PCE Price Index m/m",
+   "title": "ECB President Lagarde Speaks",
+   "country": "EUR",
+   "date": "2026-12-03T04:00:00-05:00",
+   "impact": "Medium"
+  },
+  {
+   "title": "ISM Services PMI",
    "country": "USD",
-   "date": "2026-11-25T08:30:00-05:00",
+   "date": "2026-12-03T10:00:00-05:00",
+   "impact": "Medium"
+  },
+  {
+   "title": "Average Hourly Earnings m/m",
+   "country": "USD",
+   "date": "2026-12-04T08:30:00-05:00",
    "impact": "High"
   },
   {
-   "title": "Prelim GDP q/q",
+   "title": "Non-Farm Employment Change",
    "country": "USD",
-   "date": "2026-11-25T08:30:00-05:00",
+   "date": "2026-12-04T08:30:00-05:00",
    "impact": "High"
   },
   {
-   "title": "Prelim GDP Price Index q/q",
+   "title": "Unemployment Rate",
    "country": "USD",
-   "date": "2026-11-25T08:30:00-05:00",
+   "date": "2026-12-04T08:30:00-05:00",
+   "impact": "High"
+  },
+  {
+   "title": "Prelim UoM Consumer Sentiment",
+   "country": "USD",
+   "date": "2026-12-04T10:00:00-05:00",
    "impact": "Medium"
   },
   {
-   "title": "Monetary Policy Report Hearings",
-   "country": "GBP",
-   "date": "2026-11-25T09:15:00-05:00",
+   "title": "Prelim UoM Inflation Expectations",
+   "country": "USD",
+   "date": "2026-12-04T10:00:00-05:00",
    "impact": "Medium"
   }
  ]

@@ -1,7 +1,13 @@
 {
- "fetchedAt": "2026-11-30T16:51:07+00:00",
+ "fetchedAt": "2026-12-01T23:47:22+00:00",
  "source": "Forex Factory",
  "events": [
+  {
+   "title": "Spanish Parliamentary Election",
+   "country": "EUR",
+   "date": "2026-11-29T06:15:00-05:00",
+   "impact": "Medium"
+  },
   {
    "title": "German Prelim CPI m/m",
    "country": "EUR",

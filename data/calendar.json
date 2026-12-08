@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T16:54:53+00:00",
+ "fetchedAt": "2026-12-08T16:37:23+00:00",
  "source": "Forex Factory",
  "events": [
   {
@@ -13,6 +13,12 @@
    "country": "EUR",
    "date": "2026-12-07T08:30:00-05:00",
    "impact": "High"
+  },
+  {
+   "title": "Treasury Sec Bessent Speaks",
+   "country": "USD",
+   "date": "2026-12-08T09:30:00-05:00",
+   "impact": "Medium"
   },
   {
    "title": "ECB President Lagarde Speaks",

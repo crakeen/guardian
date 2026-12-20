@@ -1,155 +1,29 @@
 {
- "fetchedAt": "2026-12-18T11:14:31+00:00",
+ "fetchedAt": "2026-12-20T21:28:30+00:00",
  "source": "Forex Factory",
  "events": [
   {
-   "title": "Unemployment Rate",
-   "country": "GBP",
-   "date": "2026-12-15T02:00:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "Average Earnings Index 3m/y",
-   "country": "GBP",
-   "date": "2026-12-15T02:00:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "Core PPI m/m",
+   "title": "CB Consumer Confidence",
    "country": "USD",
-   "date": "2026-12-15T08:30:00-05:00",
-   "impact": "High"
+   "date": "2026-12-22T10:00:00-05:00",
+   "impact": "Medium"
   },
   {
-   "title": "PPI m/m",
+   "title": "Core PCE Price Index m/m",
    "country": "USD",
-   "date": "2026-12-15T08:30:00-05:00",
+   "date": "2026-12-23T08:30:00-05:00",
    "impact": "High"
   },
   {
-   "title": "CPI y/y",
-   "country": "GBP",
-   "date": "2026-12-16T02:00:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "French Flash Manufacturing PMI",
-   "country": "EUR",
-   "date": "2026-12-16T03:15:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "French Flash Services PMI",
-   "country": "EUR",
-   "date": "2026-12-16T03:15:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "German Flash Manufacturing PMI",
-   "country": "EUR",
-   "date": "2026-12-16T03:30:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "German Flash Services PMI",
-   "country": "EUR",
-   "date": "2026-12-16T03:30:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "Flash Manufacturing PMI",
-   "country": "GBP",
-   "date": "2026-12-16T04:30:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "Flash Services PMI",
-   "country": "GBP",
-   "date": "2026-12-16T04:30:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "Core Retail Sales m/m",
+   "title": "Final GDP q/q",
    "country": "USD",
-   "date": "2026-12-16T08:30:00-05:00",
+   "date": "2026-12-23T08:30:00-05:00",
    "impact": "High"
   },
   {
-   "title": "Retail Sales m/m",
+   "title": "Final GDP Price Index q/q",
    "country": "USD",
-   "date": "2026-12-16T08:30:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "EU Economic Summit",
-   "country": "EUR",
-   "date": "2026-12-17T06:15:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "Monetary Policy Summary",
-   "country": "GBP",
-   "date": "2026-12-17T07:00:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "MPC Official Bank Rate Votes",
-   "country": "GBP",
-   "date": "2026-12-17T07:00:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "Official Bank Rate",
-   "country": "GBP",
-   "date": "2026-12-17T07:00:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "Main Refinancing Rate",
-   "country": "EUR",
-   "date": "2026-12-17T08:15:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "Monetary Policy Statement",
-   "country": "EUR",
-   "date": "2026-12-17T08:15:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "Philly Fed Manufacturing Index",
-   "country": "USD",
-   "date": "2026-12-17T08:30:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "ECB Press Conference",
-   "country": "EUR",
-   "date": "2026-12-17T08:45:00-05:00",
-   "impact": "High"
-  },
-  {
-   "title": "Retail Sales m/m",
-   "country": "GBP",
-   "date": "2026-12-18T02:00:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "EU Economic Summit",
-   "country": "EUR",
-   "date": "2026-12-18T06:15:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "Revised UoM Consumer Sentiment",
-   "country": "USD",
-   "date": "2026-12-18T10:00:00-05:00",
-   "impact": "Medium"
-  },
-  {
-   "title": "Revised UoM Inflation Expectations",
-   "country": "USD",
-   "date": "2026-12-18T10:00:00-05:00",
+   "date": "2026-12-23T08:30:00-05:00",
    "impact": "Medium"
   }
  ]
